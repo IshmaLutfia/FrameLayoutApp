@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCE4EC">
+
+    <!-- ELEMEN 1: Kartu Utama (Lapisan Bawah) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="30dp"
+        android:background="#FFFFFF"
+        android:elevation="10dp"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CONSER"
+            android:textColor="#C2185B"
+            android:textSize="20sp"
+            android:letterSpacing="0.2"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Isyana\nSarasvati"
+            android:textColor="#880E4F"
+            android:textSize="36sp"
+            android:lineSpacingExtra="-10dp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="60dp"
+            android:layout_height="4dp"
+            android:layout_marginTop="20dp"
+            android:background="#C2185B" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="FESTIVAL CAT 1"
+            android:textColor="#D81B60"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Alun-Alun Pancasila, Kebumen"
+            android:textColor="#AD1457"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- ELEMEN 2: Stiker VIP (Numpuk di atas kartu - Khas FrameLayout) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|right"
+        android:layout_marginEnd="15dp"
+        android:layout_marginBottom="130dp"
+        android:background="#C2185B"
+        android:paddingHorizontal="15dp"
+        android:paddingVertical="5dp"
+        android:rotation="10"
+        android:text="VIP PASS"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:elevation="12dp" />
+
+    <!-- ELEMEN 3: Tombol di Bawah -->
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_margin="30dp"
+        android:backgroundTint="#C2185B"
+        android:paddingVertical="15dp"
+        android:text="GET YOUR TICKET"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:elevation="5dp" />
+
+</FrameLayout>
